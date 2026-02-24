@@ -1,2 +1,2 @@
 # D.U.C.K
-Team D.U.C.K. XR (Dynamic User Context Kit exTENDED REALITY )
+Returning Track Team 2: D.U.C.K. XR (Dynamic User Context Kit exTENDED REALITY )
